@@ -16,23 +16,31 @@ Die Kopfzeile führt zur Startseite, zu acht Produktdetail-Entwürfen und zur Ka
 
 Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, Angebote und Merkliste. Anfragen werden nur simuliert. Der VCG-Stellflächenrechner berechnet die Stückzahl für Viereck- und Dreieckverband mit dem hinterlegten Durchmesser des gewählten VCG-Artikels.
 
-- [Startseite V2 öffnen](https://areich135.github.io/GPT/startseite/?version=v2)
-- [Kategorie Rundtöpfe V2 öffnen](https://areich135.github.io/GPT/kategorie-rundtoepfe/?version=v2)
-- [Rundtöpfe V13 öffnen](https://areich135.github.io/GPT/?version=v13)
-- [Anzuchtpaletten BP V6 öffnen](https://areich135.github.io/GPT/bp/?version=v6)
-- [Trays ST V1 öffnen](https://areich135.github.io/GPT/st/?version=v1)
+- [Startseite V2 öffnen](https://areichpp.github.io/teku-clickdummys/startseite/?version=v2)
+- [Kategorie Rundtöpfe V2 öffnen](https://areichpp.github.io/teku-clickdummys/kategorie-rundtoepfe/?version=v2)
+- [Rundtöpfe V13 öffnen](https://areichpp.github.io/teku-clickdummys/?version=v13)
+- [Anzuchtpaletten BP V6 öffnen](https://areichpp.github.io/teku-clickdummys/bp/?version=v6)
+- [Trays ST V1 öffnen](https://areichpp.github.io/teku-clickdummys/st/?version=v1)
 - [ST-Quellen und Datenzuordnung](st/SOURCE.md)
 - [Quellen, Datenzuordnung und tatsächliche Prüfungen](docs/sources-2026-10-22.md)
 
-- [Ampeln MAO V2 öffnen](https://areich135.github.io/GPT/mao/?version=v2#article-3)
-- [Ampeln MAO V1 öffnen](https://areich135.github.io/GPT/mao/v1.html?version=v1)
-- [Untersetzer MUK V1 öffnen](https://areich135.github.io/GPT/muk/?version=v1)
-- [Hänger V1 öffnen](https://areich135.github.io/GPT/mhb/?version=v1)
-- [Stockhalter SH V1 öffnen](https://areich135.github.io/GPT/sh/?version=v1)
-- [Stützgitter STG V1 öffnen](https://areich135.github.io/GPT/stg/?version=v1)
+- [Ampeln MAO V2 öffnen](https://areichpp.github.io/teku-clickdummys/mao/?version=v2#article-3)
+- [Ampeln MAO V1 öffnen](https://areichpp.github.io/teku-clickdummys/mao/v1.html?version=v1)
+- [Untersetzer MUK V1 öffnen](https://areichpp.github.io/teku-clickdummys/muk/?version=v1)
+- [Hänger V1 öffnen](https://areichpp.github.io/teku-clickdummys/mhb/?version=v1)
+- [Stockhalter SH V1 öffnen](https://areichpp.github.io/teku-clickdummys/sh/?version=v1)
+- [Stützgitter STG V1 öffnen](https://areichpp.github.io/teku-clickdummys/stg/?version=v1)
 - [Neue Serien: Quellen und Kompatibilitäten](accessories/SOURCE.md)
 
 ## Changelog
+
+### 03.12.2026 · Umzug zum beruflichen GitHub-Account
+
+- Aktuellen Stand aus `areich135/GPT` (Commit `32cc0b25e4d64f1daefea6643b0adda57893d4e4`) nach `areichpp/teku-clickdummys` übernommen, einschließlich vollständiger bisheriger Commit-Historie, aller Produktbereiche, Originalassets und Versionsarchive.
+- Das neue Repository ist ab jetzt das Arbeitsziel. README und Projektübergabe verweisen auf die neuen Repository- und Pages-Adressen. Gestaltung, Versionsnummern und Laufzeitdateien bleiben unverändert.
+- GitHub Pages ist in den Einstellungen für Branch `main`, Ordner `/ (root)` aktiviert. Der Deploymentnachweis für den übernommenen Clickdummy-Stand folgt nach dem Upload.
+- Bisheriges Repository und dessen Pages-Einstellungen nicht verändert. Browser-Merklisten werden wegen der neuen Website-Adresse nicht automatisch übernommen.
+
 
 ### 02.12.2026 · Korrekturen in Kategorie V2 und VCG V13
 
@@ -66,7 +74,7 @@ Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, 
 
 ### 01.12.2026 · Startseite V1 und quadratische Serienköpfe
 
-- [Startseite V1](https://areich135.github.io/GPT/startseite/?version=v1) ergänzt die Journey mit Gretas Hero, sechs Kategorieeinstiegen und gruppierter Seriensuche. „Rundtöpfe“ zeigt die gesamte Kategorie. „VCG“ plus „Suchen“ öffnet dieselbe Kategorie mit der abwählbaren Serienauswahl.
+- [Startseite V1](https://areichpp.github.io/teku-clickdummys/startseite/?version=v1) ergänzt die Journey mit Gretas Hero, sechs Kategorieeinstiegen und gruppierter Seriensuche. „Rundtöpfe“ zeigt die gesamte Kategorie. „VCG“ plus „Suchen“ öffnet dieselbe Kategorie mit der abwählbaren Serienauswahl.
 - Filter aus der Kategorie werden beim Wechsel zu VCG V12 wie bisher auf Artikelebene übernommen. Die weiteren Kategorie-Kacheln führen zu den offiziellen TEKU-Kategorien.
 - Beide weißen Serienkarten sind auf allen acht aktuellen Detailseiten gleich groß und quadratisch. Der Marketingtext läuft in kleinerer Schrift, VCG ist zusätzlich gekürzt. Bei schmaler Ansicht stehen die Karten untereinander.
 - In Chromium geprüft: beide Kategorieeinstiege, Tastaturbedienung der Seriensuche und Filterübergabe bis VCG 12. Die Serienkarten wurden auf allen acht Detailseiten bei neun Breiten von 320 bis 1920 px vermessen und auf Textüberlauf geprüft.
@@ -225,7 +233,7 @@ Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, 
 
 ## Stellflächenrechner V7
 
-- [Zum Rechner-CTA von VCG 11](https://areich135.github.io/GPT/?version=v7&calculator=3)
+- [Zum Rechner-CTA von VCG 11](https://areichpp.github.io/teku-clickdummys/?version=v7&calculator=3)
 - [Wiederverwendbarer Code](space-calculator/)
 - [Einbindung, Formeln, Quellen und Prüfungen](docs/calculator-v7.md)
 - Rechenprüfung: `node --test tests/space-engine.test.cjs`

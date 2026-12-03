@@ -1,8 +1,8 @@
 # TEKU Website – verbindliche Übergabe für die Clickdummys
 
-**Dokumentrevision:** 27 · **Stand:** 02.12.2026
-**Ausgangsbasis dieser Änderung:** 5e4770f; aktuelle Änderungen siehe README-Changelog
-**Repository:** https://github.com/areich135/GPT · **Arbeitsbranch:** main
+**Dokumentrevision:** 28 · **Stand:** 03.12.2026
+**Ausgangsbasis dieses Umzugs:** areich135/GPT@32cc0b25e4d64f1daefea6643b0adda57893d4e4; aktuelle Änderungen siehe README-Changelog
+**Repository:** https://github.com/areichpp/teku-clickdummys · **Arbeitsbranch:** main
 
 Diese Übergabe soll einen neuen Chat arbeitsfähig machen, ohne den gesamten alten Verlauf zu laden. Sie beschreibt den freigegebenen Stand, die bewussten Unterschiede zwischen den Produktbereichen und die Grenzen des Dummys. Vor jeder Aufgabe den aktuellen Remote-Stand prüfen: Eine im ChatGPT-Projekt hochgeladene Kopie kann älter sein als die Datei im Repository.
 
@@ -35,16 +35,16 @@ Keine erfundenen Produktdaten, Patenttexte, Siegel, Bilder, Verkaufsargumente od
 
 | Bereich | Aktueller Stand | Aktuelle Dateien | Öffentlicher Einstieg |
 |---|---|---|---|
-| Startseite | V2 | startseite/ | https://areich135.github.io/GPT/startseite/?version=v2 |
-| Kategorie Rundtöpfe | V2 | kategorie-rundtoepfe/ | https://areich135.github.io/GPT/kategorie-rundtoepfe/?version=v2 |
-| Rundtöpfe, Serie VCG | V13 | Repository-Stamm | https://areich135.github.io/GPT/?version=v13 |
-| Anzuchtpaletten, Serie BP | V6 | bp/ | https://areich135.github.io/GPT/bp/?version=v6 |
-| Transport- und Kulturtrays, Serie ST | V1 | st/ | https://areich135.github.io/GPT/st/?version=v1 |
-| Ampeln, Serie MAO | V2 | mao/ | https://areich135.github.io/GPT/mao/?version=v2 |
-| Untersetzer, Serie MUK | V1 | muk/ | https://areich135.github.io/GPT/muk/?version=v1 |
-| Hänger MHB/MHI/A | V1 | mhb/ | https://areich135.github.io/GPT/mhb/?version=v1 |
-| Stockhalter, Serie SH | V1 | sh/ | https://areich135.github.io/GPT/sh/?version=v1 |
-| Stützgitter, Serie STG | V1 | stg/ | https://areich135.github.io/GPT/stg/?version=v1 |
+| Startseite | V2 | startseite/ | https://areichpp.github.io/teku-clickdummys/startseite/?version=v2 |
+| Kategorie Rundtöpfe | V2 | kategorie-rundtoepfe/ | https://areichpp.github.io/teku-clickdummys/kategorie-rundtoepfe/?version=v2 |
+| Rundtöpfe, Serie VCG | V13 | Repository-Stamm | https://areichpp.github.io/teku-clickdummys/?version=v13 |
+| Anzuchtpaletten, Serie BP | V6 | bp/ | https://areichpp.github.io/teku-clickdummys/bp/?version=v6 |
+| Transport- und Kulturtrays, Serie ST | V1 | st/ | https://areichpp.github.io/teku-clickdummys/st/?version=v1 |
+| Ampeln, Serie MAO | V2 | mao/ | https://areichpp.github.io/teku-clickdummys/mao/?version=v2 |
+| Untersetzer, Serie MUK | V1 | muk/ | https://areichpp.github.io/teku-clickdummys/muk/?version=v1 |
+| Hänger MHB/MHI/A | V1 | mhb/ | https://areichpp.github.io/teku-clickdummys/mhb/?version=v1 |
+| Stockhalter, Serie SH | V1 | sh/ | https://areichpp.github.io/teku-clickdummys/sh/?version=v1 |
+| Stützgitter, Serie STG | V1 | stg/ | https://areichpp.github.io/teku-clickdummys/stg/?version=v1 |
 
 Der Umschalter hat acht Produktdetail-Entwürfe, „Startseite“ und „Kategorie Rundtöpfe“. Startseite V2 bietet die sechs bisherigen Kategorie-Kacheln und ein durchsuchbares Serien-/Kategorien-Dropdown. Es enthält alle 19 vorhandenen Rundtopfserien sowie die weiteren vorhandenen Dummy-Bereiche und die sechs Hauptkategorien. Gruppen-/Serienbezeichnungen sind durchsuchbar; Leerzeichen und Bindestriche werden ignoriert. Rundtopfserien öffnen Kategorie V2 mit abwählbarem Serienfilter; VCG führt von dort nach V13 und übernimmt weiterhin alle gewählten Filter und die Maßeinheit. V2-Kacheln bieten zusätzlich eine Inline-Demoanfrage für einen vorhandenen Artikel und seine Farbe. Weitere Einzelserien verlinken auf die hinterlegten Originalziele. ST V1 bleibt ein eigener Datenbestand; GP ist nicht umgesetzt.
 
@@ -569,7 +569,11 @@ Fehlt in einer Sitzung Browser/Runtime, verbleibende Prüfung klar als nicht aus
 
 ## 13. GitHub, Veröffentlichung und Übergabepflege
 
-Das öffentliche Zielrepo ist ausschließlich areich135/GPT. Der dokumentierte Veröffentlichungsweg ist GitHub Pages, Branch main, Repository-Stamm. Keine zusätzliche Site oder ein neues Hostingprojekt für diesen bestehenden Dummy erzeugen.
+Seit dem Nutzerauftrag vom 03.12.2026 ist das Arbeits- und Veröffentlichungsziel ausschließlich `areichpp/teku-clickdummys` (beruflicher Account). Der aktuelle Dateistand einschließlich aller Versionsarchive und der vollständigen bisherigen Git-Historie aus `areich135/GPT` wird übernommen. Das bisherige Repository bleibt als historische Referenz unverändert; weitere Änderungen erfolgen ausschließlich im neuen Projekt.
+
+Veröffentlichungsweg: GitHub Pages, Branch `main`, Repository-Stamm `/ (root)`; `.nojekyll` ist vorhanden. Pages ist in den Einstellungen aktiviert; HTTPS ist erzwungen. Der Deploymentnachweis für den übernommenen Clickdummy-Stand steht nach dem Upload noch aus. Die URL-Tabelle nennt bis dahin Zieladressen. Das GitHub-Plugin bietet keine Pages-Einstellungsaktion; die Konfiguration wurde in der angemeldeten GitHub-Browsersitzung geprüft. Nach Upload Deployment und öffentliche Einstiege prüfen und diesen Status aktualisieren. Kein zusätzliches Hostingprojekt erzeugen.
+
+Das neue Repository ist derzeit öffentlich. Bei GitHub Free benötigt Pages ein öffentliches Repository; ein privates Repository mit öffentlicher Pages-Website erfordert bei diesem persönlichen Account GitHub Pro. Eine Sichtbarkeitsänderung wurde nicht beauftragt. Merklisten im Browser sind an die Website-Adresse gebunden und werden nicht automatisch vom bisherigen Auftritt übertragen.
 
 Vor Schreiben Branch-Head und lokalen Zustand prüfen. Nur eigene, zum Auftrag gehörende Dateien ändern. Nutzeränderungen nicht überschreiben. Geprüften erwarteten Head für die Branchaktualisierung verwenden; kein Force-Push.
 
@@ -594,7 +598,7 @@ Diese Markdown-Datei als Projektquelle hinterlegen. GitHub im neuen Chat auswäh
 
 Empfohlener Startauftrag:
 
-    Arbeite im Repository areich135/GPT.
+    Arbeite im Repository areichpp/teku-clickdummys.
     Lies zuerst AGENTS.md und docs/PROJECT_HANDOVER.md.
     Prüfe den aktuellen Stand.
     Verwende die aktuelle Repo-Fassung, falls die hochgeladene Übergabe älter ist.

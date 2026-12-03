@@ -1,6 +1,7 @@
 # TEKU Clickdummys – Arbeitsanweisungen
 
 ## Start
+- Arbeits- und Veröffentlichungsziel seit 03.12.2026: `areichpp/teku-clickdummys`, Branch `main`. Das bisherige Repo `areich135/GPT` nicht für neue Änderungen verwenden.
 - Lies zuerst docs/PROJECT_HANDOVER.md: Einstieg, Quellenrangfolge, Versions-/Unterschiedstabelle und Dateikarte; anschließend nur die zum Auftrag passenden Fachabschnitte.
 - Prüfe den aktuellen Remote-Stand. Eine hochgeladene Projektkopie kann veraltet sein; die aktuelle Repo-Fassung und der neueste Nutzerauftrag sind maßgeblich.
 - Lies danach gezielt betroffene Dateien. Lade weder sämtliche Archive noch alte Chatprotokolle pauschal.
