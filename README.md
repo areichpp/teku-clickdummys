@@ -38,7 +38,9 @@ Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, 
 
 - Aktuellen Stand aus `areich135/GPT` (Commit `32cc0b25e4d64f1daefea6643b0adda57893d4e4`) nach `areichpp/teku-clickdummys` übernommen, einschließlich vollständiger bisheriger Commit-Historie, aller Produktbereiche, Originalassets und Versionsarchive.
 - Das neue Repository ist ab jetzt das Arbeitsziel. README und Projektübergabe verweisen auf die neuen Repository- und Pages-Adressen. Gestaltung, Versionsnummern und Laufzeitdateien bleiben unverändert.
-- GitHub Pages ist in den Einstellungen für Branch `main`, Ordner `/ (root)` aktiviert. Der Deploymentnachweis für den übernommenen Clickdummy-Stand folgt nach dem Upload.
+- GitHub Pages ist für Branch `main`, Ordner `/ (root)` aktiviert; HTTPS ist eingeschaltet. Veröffentlichung nach Übernahme des geprüften Importstands nach `main`.
+- Vollständige bisherige Git-Historie als Vorgeschichte erhalten. Einmaligen GitHub-Importablauf nach erfolgreichem Import wieder entfernt; dauerhaft bleibt die vorhandene statische Pages-Veröffentlichung.
+- Prüfung: importierte Laufzeitdateien, Assets und Versionsarchive per Git-Objektvergleich identisch zum Quellstand; zehn aktuelle HTML-Einstiege mit 403 lokalen Ressourcenverweisen vorhanden. Git-Historie und Diff-Whitespace geprüft.
 - Bisheriges Repository und dessen Pages-Einstellungen nicht verändert. Browser-Merklisten werden wegen der neuen Website-Adresse nicht automatisch übernommen.
 
 
