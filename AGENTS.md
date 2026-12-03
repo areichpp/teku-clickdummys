@@ -8,8 +8,10 @@
 
 ## Umsetzung
 - Erhalte Gestaltung, Daten und nicht beauftragte Funktionen. Bewusste Unterschiede zwischen VCG und BP nicht ohne Auftrag vereinheitlichen.
+- Grundfunktionen für Merkliste und Anfrage auf allen aktuellen PDPs gemeinsam halten (`selection-current.js`, `request-current.js`, `favorites-current.js`). Bereichsspezifische Produktdarstellung getrennt erhalten; Archive nicht auf neue Runtime umstellen.
 - Beachte die späten Renderer-/CSS-Überschreibungen und die getrennten Kreis-/Rechteckrechner.
 - Erfinde keine Produktbilder, Werte, Siegel, Patenttexte oder Zuordnungen. Fehlende Quellen konkret benennen.
+- Für inhaltliche oder funktionale Neuerungen eine neue Version anlegen und den vorherigen Stand funktionsfähig erhalten. Reine Korrekturen dürfen die aktuelle Version aktualisieren, sofern der Nutzer keine neue Version verlangt.
 - Kläre nur wesentliche Lücken. Setze ausreichend klare Aufträge direkt um. Versionierung und Veröffentlichung richten sich nach dem aktuellen Nutzerauftrag und fortgeltender Freigabe.
 - Keine sensiblen Daten, Preview-Verzeichnisse oder Chatdumps committen. Keine fremden Änderungen überschreiben; kein Force-Push.
 

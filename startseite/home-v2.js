@@ -25,18 +25,18 @@
   const groups = [
     {label:'Rundtöpfe', items:ROUND_POT_SERIES.map(roundPot)},
     {label:'Vierkanttöpfe', items:[entry('Vierkanttöpfe – Kategorie', 'assets/vierkanttoepfe.webp', 'https://www.poeppelmann.com/de/teku/Produkte/Vierkanttoepfe.html')]},
-    {label:'Trays', items:[entry('ST – Transport- und Kulturtrays', 'assets/trays.webp', '../st/?version=v1')]},
-    {label:'Anzuchtpaletten', items:[entry('BP – Anzuchtpaletten', 'assets/anzuchtpaletten.webp', '../bp/?version=v6')]},
+    {label:'Trays', items:[entry('ST – Transport- und Kulturtrays', 'assets/trays.webp', '../st/?version=v2')]},
+    {label:'Anzuchtpaletten', items:[entry('BP – Anzuchtpaletten', 'assets/anzuchtpaletten.webp', '../bp/?version=v7')]},
     {label:'Ampeln, Schalen & Dekorgefäße', items:[
       entry('MAK – Ampeln – Spritzguss', '../accessories/assets/456506-mak-ton-pr.webp', 'https://www.poeppelmann.com/de/teku/produkte/mak-ampeln'),
-      entry('MAO – Ampeln – Spritzguss', '../accessories/assets/672757-mao-25-ton-pr.webp', '../mao/?version=v2'),
+      entry('MAO – Ampeln – Spritzguss', '../accessories/assets/672757-mao-25-ton-pr.webp', '../mao/?version=v3'),
       entry('Ampeln, Schalen & Dekorgefäße – Kategorie', 'assets/ampeln.webp', 'https://www.poeppelmann.com/de/teku/Produkte/Ampeln-Schalen-Dekorgefaesse.html')
     ]},
     {label:'Zubehör', items:[
-      entry('MUK – Untersetzer', 'assets/zubehoer.webp', '../muk/?version=v1'),
-      entry('MHB / MHI / A – Hänger', 'assets/zubehoer.webp', '../mhb/?version=v1'),
-      entry('SH – Stockhalter', 'assets/zubehoer.webp', '../sh/?version=v1'),
-      entry('STG – Stützgitter', 'assets/zubehoer.webp', '../stg/?version=v1'),
+      entry('MUK – Untersetzer', 'assets/zubehoer.webp', '../muk/?version=v2'),
+      entry('MHB / MHI / A – Hänger', 'assets/zubehoer.webp', '../mhb/?version=v2'),
+      entry('SH – Stockhalter', 'assets/zubehoer.webp', '../sh/?version=v2'),
+      entry('STG – Stützgitter', 'assets/zubehoer.webp', '../stg/?version=v2'),
       entry('Zubehör – Kategorie', 'assets/zubehoer.webp', 'https://www.poeppelmann.com/de/teku/Produkte/Zubehoer.html')
     ]}
   ];

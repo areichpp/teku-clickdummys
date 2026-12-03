@@ -238,7 +238,7 @@
     if (series.code !== 'VCG') return series.url;
     const url = new URL(series.url, location.href);
     const params = url.searchParams;
-    params.set('version', 'v13');
+    params.set('version', 'v14');
     params.set('from', 'round-pot-category');
     params.set('unit', unit);
     if (color) params.set('color', color);

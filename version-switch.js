@@ -3,14 +3,14 @@
  const root=new URL('./',document.currentScript.src);
  const areas=[
   {base:'startseite/',label:'Startseite',code:'TEKU',count:2,archives:{v1:'startseite/v1.html'}},
-  {base:'',label:'Rundtöpfe',code:'VCG',count:13,archives:{v12:'v12.html'}},
-  {base:'bp/',label:'Anzuchtpaletten',code:'BP',count:6},
-  {base:'st/',label:'Trays',code:'ST',count:1},
-  {base:'mao/',label:'Ampeln',code:'MAO',count:2,archives:{v1:'mao/v1.html'}},
-  {base:'muk/',label:'Untersetzer',code:'MUK',count:1},
-  {base:'mhb/',label:'Hänger',code:'MHB / MHI / A',count:1},
-  {base:'sh/',label:'Stockhalter',code:'SH',count:1},
-  {base:'stg/',label:'Stützgitter',code:'STG',count:1},
+  {base:'',label:'Rundtöpfe',code:'VCG',count:14,archives:{v12:'v12.html',v13:'v13.html'}},
+  {base:'bp/',label:'Anzuchtpaletten',code:'BP',count:7,archives:{v6:'bp/v6.html'}},
+  {base:'st/',label:'Trays',code:'ST',count:2,archives:{v1:'st/v1.html'}},
+  {base:'mao/',label:'Ampeln',code:'MAO',count:3,archives:{v1:'mao/v1.html',v2:'mao/v2.html'}},
+  {base:'muk/',label:'Untersetzer',code:'MUK',count:2,archives:{v1:'muk/v1.html'}},
+  {base:'mhb/',label:'Hänger',code:'MHB / MHI / A',count:2,archives:{v1:'mhb/v1.html'}},
+  {base:'sh/',label:'Stockhalter',code:'SH',count:2,archives:{v1:'sh/v1.html'}},
+  {base:'stg/',label:'Stützgitter',code:'STG',count:2,archives:{v1:'stg/v1.html'}},
   {base:'kategorie-rundtoepfe/',label:'Kategorie Rundtöpfe',code:'Kategorie',count:2,archives:{v1:'kategorie-rundtoepfe/v1.html'}},
  ];
  const area=areas.find(a=>a.base&&location.pathname.startsWith(new URL(a.base,root).pathname))||areas.find(a=>!a.base);

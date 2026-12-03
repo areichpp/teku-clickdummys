@@ -4,35 +4,52 @@ Die Kopfzeile führt zur Startseite, zu acht Produktdetail-Entwürfen und zur Ka
 
 - **Startseite:** V2 mit durchsuchbarem Kategorien-/Serien-Dropdown.
 - **Kategorie Rundtöpfe:** V2 mit mitlaufenden Ergebnissen und direkten Muster-/Angebotsbuttons in den Serienkarten. V1 bleibt erreichbar.
-- **Rundtöpfe / VCG:** V13 mit SKU-begrenztem Sticky-Filter, großer Merkliste und live ergänzter Anfrage; V1–V12 bleiben über den Versionsumschalter erreichbar.
-- **Anzuchtpaletten / BP:** V6 mit 20 Artikeln, eigenem Rechteckrechner und animiertem Ausrichtungswechsel; V1–V5 bleiben erreichbar. Plug-, Tray- und Zellmaße sind separat benannt.
-- **Trays / ST:** V1 mit 30 Transport- und Kulturtrays, eigenen Filtern, CC-Lagen-Werten und passenden Töpfen.
+- **Rundtöpfe / VCG:** V14 mit SKU-begrenztem Sticky-Filter, großer Merkliste und live ergänzter Anfrage; V1–V13 bleiben über den Versionsumschalter erreichbar.
+- **Anzuchtpaletten / BP:** V7 mit 20 Artikeln, eigenem Rechteckrechner und animiertem Ausrichtungswechsel; V1–V6 bleiben erreichbar. Plug-, Tray- und Zellmaße sind separat benannt.
+- **Trays / ST:** V2 mit 30 Transport- und Kulturtrays, Maßzeichnung und CC-Wagen oberhalb der Maßtabelle sowie lokalen CC-Lagen-Tooltips. V1 bleibt über den Versionsumschalter erreichbar.
 
-- **Ampeln / MAO:** V2 mit 5 Artikeln, 38 Varianten und Zubehörauswahl im Dialog. V1 bleibt über den Versionsumschalter erreichbar.
-- **Untersetzer / MUK:** V1 mit 2 Artikeln, 4 Varianten und katalogbelegten MAK-Zuordnungen.
-- **Hänger / MHB, MHI, A:** V1 mit 4 Artikeln, 34 Varianten und Erklärung des Haken-Durchmessers.
-- **Stockhalter / SH:** V1 mit SH 17 und SH 19, Verpackungsdaten und je sechs Rundtopfkacheln.
-- **Stützgitter / STG:** V1 mit 9 Artikeln, Durchmesser und Höhe, Verpackungsdaten und passenden Rundtöpfen.
+- **Ampeln / MAO:** V3 mit 5 Artikeln, 38 Varianten und Zubehörauswahl im Dialog. V1 und V2 bleiben über den Versionsumschalter erreichbar.
+- **Untersetzer / MUK:** V2 mit 2 Artikeln, 4 Varianten und katalogbelegten MAK-Zuordnungen.
+- **Hänger / MHB, MHI, A:** V2 mit 4 Artikeln, 34 Varianten und Erklärung des Haken-Durchmessers.
+- **Stockhalter / SH:** V2 mit SH 17 und SH 19, Verpackungsdaten und je sechs Rundtopfkacheln.
+- **Stützgitter / STG:** V2 mit 9 Artikeln, Durchmesser und Höhe, Verpackungsdaten und passenden Rundtöpfen.
 
 Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, Angebote und Merkliste. Anfragen werden nur simuliert. Der VCG-Stellflächenrechner berechnet die Stückzahl für Viereck- und Dreieckverband mit dem hinterlegten Durchmesser des gewählten VCG-Artikels.
 
 - [Startseite V2 öffnen](https://areichpp.github.io/teku-clickdummys/startseite/?version=v2)
 - [Kategorie Rundtöpfe V2 öffnen](https://areichpp.github.io/teku-clickdummys/kategorie-rundtoepfe/?version=v2)
-- [Rundtöpfe V13 öffnen](https://areichpp.github.io/teku-clickdummys/?version=v13)
-- [Anzuchtpaletten BP V6 öffnen](https://areichpp.github.io/teku-clickdummys/bp/?version=v6)
-- [Trays ST V1 öffnen](https://areichpp.github.io/teku-clickdummys/st/?version=v1)
+- [Rundtöpfe V14 öffnen](https://areichpp.github.io/teku-clickdummys/?version=v14)
+- [Anzuchtpaletten BP V7 öffnen](https://areichpp.github.io/teku-clickdummys/bp/?version=v7)
+- [Trays ST V2 öffnen](https://areichpp.github.io/teku-clickdummys/st/?version=v2)
 - [ST-Quellen und Datenzuordnung](st/SOURCE.md)
 - [Quellen, Datenzuordnung und tatsächliche Prüfungen](docs/sources-2026-10-22.md)
 
-- [Ampeln MAO V2 öffnen](https://areichpp.github.io/teku-clickdummys/mao/?version=v2#article-3)
+- [Ampeln MAO V3 öffnen](https://areichpp.github.io/teku-clickdummys/mao/?version=v3#article-3)
 - [Ampeln MAO V1 öffnen](https://areichpp.github.io/teku-clickdummys/mao/v1.html?version=v1)
-- [Untersetzer MUK V1 öffnen](https://areichpp.github.io/teku-clickdummys/muk/?version=v1)
-- [Hänger V1 öffnen](https://areichpp.github.io/teku-clickdummys/mhb/?version=v1)
-- [Stockhalter SH V1 öffnen](https://areichpp.github.io/teku-clickdummys/sh/?version=v1)
-- [Stützgitter STG V1 öffnen](https://areichpp.github.io/teku-clickdummys/stg/?version=v1)
+- [Untersetzer MUK V2 öffnen](https://areichpp.github.io/teku-clickdummys/muk/?version=v2)
+- [Hänger V2 öffnen](https://areichpp.github.io/teku-clickdummys/mhb/?version=v2)
+- [Stockhalter SH V2 öffnen](https://areichpp.github.io/teku-clickdummys/sh/?version=v2)
+- [Stützgitter STG V2 öffnen](https://areichpp.github.io/teku-clickdummys/stg/?version=v2)
 - [Neue Serien: Quellen und Kompatibilitäten](accessories/SOURCE.md)
 
 ## Changelog
+
+### 03.12.2026 · Gemeinsame Anfrage und Merkliste auf allen PDPs; Ampeln MAO V3
+
+- Neue Versionen: VCG V14, BP V7, ST V2, MAO V3 sowie MUK/MHB/SH/STG jeweils V2. Vorgänger bleiben mit ihren bisherigen Feature-Skripten erhalten; bei den neuen HTML-Archiven wurde nur der Cacheparameter des gemeinsamen Versionsumschalters aktualisiert.
+- Alle acht aktuellen PDPs nutzen dieselben Listen-, Anfrage- und Merklistenmodule aus der VCG-V13-Grundlage. Anfragearten und Mengen je Artikel/Farbe, automatische Ergänzung laufender Anfragen, Erhalt von Mengen/Kontakt-/Adressentwürfen, große Merkliste und lokal gespeicherte Merklisten-Schlüssel. Kein Download und keine Speicherung von Kontaktdaten.
+- Checkout übernimmt sämtliche vorgemerkten Muster und Angebote mit den tatsächlich gespeicherten Anfragearten. Derselbe Artikel in beiden Listen wird nur einmal mit beiden Arten angezeigt. Neue Artikel aktivieren keine zusätzlichen Arten bei anderen Artikeln. Änderungen nach Schritt 2 führen mit erhaltenen Eingaben zurück zur Mengenauswahl. Der Dummy-Abschluss entfernt nur abgeschlossene Vormerkungen; Merkliste und weitere offene Vormerkungen bleiben erhalten.
+- MAO-Zubehörmodal: Ampel initial ausgewählt; Hänger/Untersetzer optional und initial abgewählt. Keine Hänger-Bestellnummer. Unten rechts in beiden Zubehörfeldern ein normal gesetzter 14-px-Link „Weitere Produktinfos“ zur konkreten Hänger-/Untersetzer-PDP; neuer Tab erhält die Bundle-Auswahl. Hängerlink folgt MHI 38/45. Die offene MUK-Demo-Zuordnung bleibt gekennzeichnet.
+- Aktuelle Einstiege und Produktlinks führen zu den neuen Versionen; alte Versionslinks und Artikelanker bleiben nutzbar. Quellen und Produktsachwerte unverändert.
+- Prüfung: alle acht aktuellen PDPs mit getrennten/gleichzeitigen Anfragearten, Ergänzung eines zweiten Artikels und erhaltenen Mengen/Kontakten im Chromium geprüft. MAO-25-Bundle mit drei Artikeln, individuelle Auswahl, vollständiger Dummy-Abschluss und erhaltene Restvormerkungen/Merkliste; Schritt-2-Rücksprung mit Adresserhalt, geschlossener Entwurf und Merklisten-Reload geprüft. MAO-Modal/Formular bei 390/768/1440 px ohne horizontalen Überlauf. Tray-Zeichnungen und Tooltip per Hover/Fokus/Klick/Escape, cm/inch und Reiterwechsel geprüft. Acht Vorgänger/Rückwechsel mit Queryparametern und Artikelankern sowie isolierten alten Feature-Modulen geprüft. JavaScript-Syntax, Archiv-/Ressourcenvergleich und Diff-Whitespace bestanden.
+
+
+### 03.12.2026 · Trays ST V2: Maßzeichnung und CC-Wagen
+
+- Unter „Technische Daten → Maße“ stehen oberhalb der Tabelle die vorhandene Tray-Maßzeichnung A/B/C und das Originalpiktogramm des CC-Wagens.
+- Kleine Tooltips an „Trays pro CC-Lage“ und „Pflanztöpfe pro CC-Lage“ erklären jeweils die einzelne Ablageebene und den zugehörigen Mengenwert. Bedienbar per Hover, Fokus oder Klick; Escape und Außenklick schließen die Hilfe. Position bleibt innerhalb des sichtbaren Bereichs.
+- V1 unter `st/v1.html` mit unveränderter Feature-Runtime erhalten (nur Cacheparameter des gemeinsamen Versionsumschalters erneuert). V2 lädt ausschließlich die neuen Ergänzungen `st/v2.js/css`; bisherige Runtime und Daten bleiben erhalten. Versionsumschalter führt V1/V2, behält Queryparameter und Artikelanker; aktuelle Seriensuche führt zu V2.
+- Vorgabe für kommende inhaltliche/funktionale Neuerungen in AGENTS.md und Projektübergabe festgehalten: neue Version mit erhaltenem Vorgänger.
 
 ### 03.12.2026 · Greta-Abgleich in Startseite V2, Kategorie V2, VCG V13 und ST V1
 
