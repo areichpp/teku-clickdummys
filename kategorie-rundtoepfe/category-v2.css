@@ -4,7 +4,7 @@
 .series-tile-link{flex:1;min-height:clamp(115px,10.3vw,200px);padding-bottom:30px}
 .series-tile-link .card-arrow{bottom:8px}
 .series-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 clamp(9px,.8vw,16px) 14px}
-.series-actions button{min-width:0;min-height:40px;padding:7px 5px;border-radius:99px;background:var(--pink);color:#fff;font-size:clamp(10px,.65vw,13px);line-height:1.2;font-weight:700}
+.series-actions button{min-width:0;height:30px;min-height:30px;align-self:center;padding:4px 5px;border-radius:99px;background:var(--pink);color:#fff;font-size:clamp(10px,.65vw,13px);line-height:1.2;font-weight:700}
 .series-actions button:hover{background:#bb257c}
 .category-request{grid-column:1/-1}
 .category-request select,.category-request textarea{font:inherit}

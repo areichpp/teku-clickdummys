@@ -29,3 +29,10 @@ Navigation und Gestaltung übernehmen die bestehenden VCG-/BP-Komponenten; der D
 Die Originalseite nennt Etikettenaufnahmen für ST 2840 … und ST 3156 … (erneut abgerufen 17.11.2026). Der November-Adapter zeigt für diese Reihen den Sternchenhinweis „Mit Etikettenschlitz“. Endgültige SKU-Freigabe durch TEKU/PIM offen; keine Schlitzmaße ergänzt.
 
 Die schon vorhandenen Original-Vorteilsbilder `21298-teku-mehrwert-stabilitaet-boden-lgcup-st-dst.webp` und `21311-teku-mehrwert-verkaufsfoerderung-etiketten-pt.webp` werden nun zusätzlich in Galerie und technischen Daten gezeigt. Sie sind ausdrücklich als Serienillustrationen beschriftet, keine artikelgenauen Boden-/Etikettenschlitzfotos. Weitere reale Fotos lassen sich je Produkt über `detailImages` mit `src` und `label` ergänzen.
+
+
+## Gestaltungsvorlage 03.12.2026
+
+Die gemeinsame technische Bildansicht verwendet je Artikel unverändert dessen Originalproduktfoto und das gelieferte Bodendetail aus `image(20261203-120514).png` (Greta). Das Bodendetail ist ein unveränderter kreisförmiger Ausschnitt dieser Grafik; sichtbare Nummer, Bodenname und orange Entwurfsnotiz werden nicht übernommen. Der Name ist nicht belegt. `st-bodendetail-greta.png` und die 30 daraus abgeleiteten WebP-Kompositionen sind zusätzliche Gestaltungsassets, getrennt von den 69 Originalassets im bisherigen Manifest. Der Ausschnitt ersetzt in technischen Daten und SKU-Bilddialog die bisherige Stabilitätsillustration. Dieses Vorteilsbild bleibt im Vorteile-Reiter erhalten.
+
+Die Kompositionen werden mit `node scripts/build-st-composites.cjs` aus vorhandenen lokalen Bildern erzeugt. Herkunft, Ausschnitt und Prüfsummen: `design-assets.json`. Der Boden ist ausdrücklich eine Serienillustration; keine artikelgenaue Bauform oder neuer Sachname wird behauptet. Die ganze Komposition öffnet die konkrete SKU zuerst in der Produktansicht; im selben Dialog ist die Bodenansicht wählbar. Optionale Datenfelder `floorName` und `floorNumber` erlauben später eine freigegebene Beschriftung. Die Beispieldaten der Grafik ersetzen keine Originalwerte.

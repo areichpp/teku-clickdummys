@@ -42,9 +42,9 @@ function measureTable(p){
  const dimension=new Intl.NumberFormat('de-DE',{minimumFractionDigits:1,maximumFractionDigits:2});
  const info='<button class="cc-info" type="button" data-st-cc-info aria-label="CC-Lage erklären">i</button>';
  return TEKUTechnical.table([
-  ['Länge Tray A in cm',p.length==null?null:dimension.format(p.length),'length'],
-  ['Breite Tray B in cm',p.width==null?null:dimension.format(p.width),'width'],
-  ['Höhe Tray C in cm',p.height==null?null:dimension.format(p.height),'height'],
+  ['A · Länge Tray in cm',p.length==null?null:dimension.format(p.length),'length'],
+  ['B · Breite Tray in cm',p.width==null?null:dimension.format(p.width),'width'],
+  ['C · Höhe Tray in cm',p.height==null?null:dimension.format(p.height),'height'],
   ['Pflanztöpfe pro Tray',value(p.pots)],
   ['Trays pro CC-Lage '+info,value(p.ccTrays)],
   ['Pflanztöpfe pro CC-Lage '+info,value(p.ccPots)]

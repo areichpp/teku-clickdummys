@@ -4,6 +4,10 @@
   const input = document.querySelector('#series-combobox');
   const toggle = document.querySelector('#series-toggle');
   const listbox = document.querySelector('#series-options');
+  const optionsPanel = document.querySelector('#series-options-panel');
+  const scrollbar = optionsPanel.querySelector('.series-scrollbar');
+  const track = scrollbar.querySelector('.series-scroll-track');
+  const thumb = scrollbar.querySelector('.series-scroll-thumb');
   const form = input.closest('form');
   const submit = form.querySelector('[type="submit"]');
   const menuButton = document.querySelector('#home-menu-button');
@@ -56,6 +60,55 @@
   }
   const empty=document.createElement('p');empty.className='series-empty';empty.textContent='Keine passende Kategorie oder Serie gefunden.';empty.hidden=true;empty.setAttribute('role','status');listbox.append(empty);
   const status=document.createElement('span');status.className='sr-only';status.setAttribute('role','status');input.parentElement.after(status);
+  function updateScrollbar() {
+    if(optionsPanel.hidden)return;
+    const maximum=listbox.scrollHeight-listbox.clientHeight;
+    scrollbar.hidden=maximum<=1;
+    if(maximum<=1)return;
+    const height=track.clientHeight;
+    const size=Math.min(height,Math.max(38,height*listbox.clientHeight/listbox.scrollHeight));
+    thumb.style.height=size+'px';
+    thumb.style.top=(height-size)*listbox.scrollTop/maximum+'px';
+    track.setAttribute('aria-valuenow',String(Math.round(100*listbox.scrollTop/maximum)));
+    scrollbar.querySelector('[data-series-scroll="-1"]').disabled=listbox.scrollTop<=0;
+    scrollbar.querySelector('[data-series-scroll="1"]').disabled=listbox.scrollTop>=maximum-1;
+  }
+  let drag=null;
+  track.addEventListener('pointerdown',event=>{
+    if(event.button!==0)return;
+    event.preventDefault();
+    const travel=track.clientHeight-thumb.offsetHeight;
+    if(travel<=0)return;
+    const maximum=listbox.scrollHeight-listbox.clientHeight;
+    if(event.target!==thumb){
+      listbox.scrollTop=(event.clientY-track.getBoundingClientRect().top-thumb.offsetHeight/2)/travel*maximum;
+    }
+    drag={pointer:event.pointerId,y:event.clientY,scroll:listbox.scrollTop,ratio:maximum/travel};
+    track.setPointerCapture(event.pointerId);
+    updateScrollbar();
+  });
+  track.addEventListener('pointermove',event=>{
+    if(drag?.pointer!==event.pointerId)return;
+    listbox.scrollTop=drag.scroll+(event.clientY-drag.y)*drag.ratio;
+    updateScrollbar();
+  });
+  track.addEventListener('lostpointercapture',()=>{drag=null;});
+  scrollbar.addEventListener('click',event=>{
+    const button=event.target.closest('[data-series-scroll]');
+    if(button)listbox.scrollTop+=Number(button.dataset.seriesScroll)*68;
+    updateScrollbar();
+  });
+  track.addEventListener('keydown',event=>{
+    const distance={ArrowUp:-34,ArrowDown:34,PageUp:-listbox.clientHeight,PageDown:listbox.clientHeight,Home:-listbox.scrollHeight,End:listbox.scrollHeight}[event.key];
+    if(distance===undefined)return;
+    event.preventDefault();listbox.scrollTop+=distance;updateScrollbar();
+  });
+  listbox.addEventListener('scroll',updateScrollbar,{passive:true});
+  new ResizeObserver(updateScrollbar).observe(listbox);
+  optionsPanel.addEventListener('keydown',event=>{
+    if(event.key!=='Escape')return;
+    event.preventDefault();showOptions(false);input.focus();
+  });
   function activate(index) {
     items.forEach(item=>item.option.removeAttribute('data-active'));
     active=visible.length ? Math.max(0,Math.min(index,visible.length-1)) : -1;
@@ -73,9 +126,9 @@
     listbox.scrollTop=0;activate(0);
   }
   function showOptions(open) {
-    listbox.hidden=!open;input.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-expanded',String(open));
+    optionsPanel.hidden=!open;input.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-expanded',String(open));
     if(!open)input.removeAttribute('aria-activedescendant');
-    else activate(Math.max(0,visible.indexOf(selected)));
+    else {activate(Math.max(0,visible.indexOf(selected)));updateScrollbar();}
   }
   function choose(item) {
     if(!item)return;
@@ -97,13 +150,13 @@
   }
   input.addEventListener('click',open);
   input.addEventListener('input',()=>{selected=null;submit.disabled=true;items.forEach(item=>item.option.setAttribute('aria-selected','false'));filter(input.value);showOptions(true);});
-  toggle.addEventListener('click',()=>{if(listbox.hidden)open();else showOptions(false);input.focus();});
+  toggle.addEventListener('click',()=>{if(optionsPanel.hidden)open();else showOptions(false);input.focus();});
   input.addEventListener('keydown',event=>{
     if(event.key==='Tab'){showOptions(false);return;}
     if(event.key==='Escape'){event.preventDefault();showOptions(false);return;}
-    if(event.key==='Enter'&&!listbox.hidden){event.preventDefault();choose(visible[active]);return;}
+    if(event.key==='Enter'&&!optionsPanel.hidden){event.preventDefault();choose(visible[active]);return;}
     if(!['ArrowDown','ArrowUp'].includes(event.key))return;
-    event.preventDefault();if(listbox.hidden){open();return;}activate(active+(event.key==='ArrowDown'?1:-1));
+    event.preventDefault();if(optionsPanel.hidden){open();return;}activate(active+(event.key==='ArrowDown'?1:-1));
   });
   listbox.addEventListener('mousedown',event=>event.preventDefault());
   listbox.addEventListener('click',event=>{const option=event.target.closest('[role="option"]');if(option)choose(items[Number(option.dataset.index)]);});

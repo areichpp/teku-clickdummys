@@ -259,3 +259,11 @@
 @media (max-width: 340px) {
   .series-marketing p, .series-marketing ul { font-size: 11px; }
 }
+
+[data-series-marketing="ST"] .st-composite-figure{display:block;text-align:left}
+[data-series-marketing="ST"] .st-composite-figure .technical-composite{width:min(100%,300px);margin:24px auto 0}
+[data-series-marketing="ST"].st-page .st-composite-figure .technical-composite img{display:block;width:100%;height:auto;max-height:none}
+[data-series-marketing="ST"] .st-composite-figure figcaption{margin-top:24px}
+[data-series-marketing="ST"] .st-composite-figure figcaption small{font-size:10px;color:var(--muted)}
+[data-series-marketing="ST"] .st-composite-figure figcaption button{display:flex;align-items:center;gap:6px;font-size:13px}
+[data-series-marketing="ST"] .st-composite-figure .detail-number{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--navy);color:white;font-size:10px}

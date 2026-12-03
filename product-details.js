@@ -18,7 +18,7 @@
     if(!rectangular)return [first,...roundDetails];
     const extras=[];
     if(p.floor)extras.push({src:p.floor,label:'Bodenansicht',note:'Bodenkonstruktion · '+p.name});
-    if(st)extras.push({src:'assets/21298-teku-mehrwert-stabilitaet-boden-lgcup-st-dst.webp',label:'Bodenansicht',note:'Bodendetail der Serie ST · Serienillustration'});
+    if(st)extras.push({src:'assets/st-bodendetail-greta.png',label:'Bodenansicht',note:'Bodendetail aus der ST-Gestaltungsvorlage · Serienillustration'});
     if(st&&/^ST (2840|3156)(?:[\s/\-]|$)/.test(p.name))extras.push({src:'assets/21311-teku-mehrwert-verkaufsfoerderung-etiketten-pt.webp',label:'Etikettenschlitz',note:'Etikettenschlitz · Serienillustration'});
     return [first,...extras,...(p.detailImages||[])];
   }
@@ -201,6 +201,12 @@
       // One raster image contains the original product and both circular details.
       // Numbered captions remain separate, accessible links into the dialog.
       fig.innerHTML=`<button class="technical-composite" data-technical-view="0" data-id="${p.index}" aria-label="${escapeHTML(p.name)} · Produktansicht vergrößern"><img src="assets/technical-composites/${escapeHTML(productImage(p).split('/').pop())}" alt="${escapeHTML(p.name)} mit Kronenrand (1) und Multilochprofilboden IV (2)"></button><figcaption><button data-technical-view="2" data-id="${p.index}"><b class="detail-number">1</b> Kronenrand</button><button data-technical-view="1" data-id="${p.index}"><b class="detail-number ${p.name==='VCG 11'?'feature-highlight':''}" ${p.name==='VCG 11'?'title="Neuheiten-Markierung als Designbeispiel · TEKU-Freigabe offen"':''}>2</b> Multilochprofilboden IV</button><small>Produktansicht: ${escapeHTML(selectedVariant(p).color)}<br>Detailabbildungen in Circular ton/grau</small></figcaption>`;
+    }else if(st){
+      const image=productImage(p).split('/').pop();
+      // The design supplies no verified floor name/number: omit both by default.
+      const caption=p.floorName?`<button data-technical-view="1" data-id="${p.index}">${p.floorNumber?`<b class="detail-number">${escapeHTML(p.floorNumber)}</b> `:''}${escapeHTML(p.floorName)}</button>`:'';
+      fig.classList.add('st-composite-figure');
+      fig.innerHTML=`<button class="technical-composite" data-technical-view="0" data-id="${p.index}" aria-label="${escapeHTML(p.name)} · Produktansicht vergrößern"><img src="assets/technical-composites/${escapeHTML(image)}" alt="${escapeHTML(p.name)} mit Bodendetail aus der Gestaltungsvorlage" loading="lazy"></button><figcaption>${caption}<small>Bodendetail · Serienillustration</small></figcaption>`;
     }else{
       const items=media(p),floor=items.findIndex(x=>/boden/i.test(x.label));
       fig.classList.add('technical-circle-figure');

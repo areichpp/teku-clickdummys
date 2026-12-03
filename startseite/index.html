@@ -7,11 +7,11 @@
   <link rel="stylesheet" href="../version-switch.css?v=20261023">
   <link rel="stylesheet" href="../kategorie-rundtoepfe/category.css?v=20261201-start">
   <link rel="stylesheet" href="home.css?v=1">
-  <link rel="stylesheet" href="home-v2.css?v=20261202">
+  <link rel="stylesheet" href="home-v2.css?v=20261203-greta">
   <script src="../version-switch.js?v=20261202-v13"></script>
   <script defer src="../data.js"></script>
   <script defer src="../kategorie-rundtoepfe/catalog.js?v=20261201-xd"></script>
-  <script defer src="home-v2.js?v=20261202"></script>
+  <script defer src="home-v2.js?v=20261203-greta"></script>
 </head>
 <body>
   <header class="site-header">
@@ -81,7 +81,14 @@
                 aria-expanded="false" aria-controls="series-options" placeholder="Kategorie oder Serie suchen …">
               <button type="button" class="series-chevron" id="series-toggle" aria-label="Produktserien anzeigen" aria-expanded="false" aria-controls="series-options"></button>
             </div>
-            <div class="series-options" id="series-options" role="listbox" aria-label="Produktserien" hidden></div>
+            <div class="series-options-panel" id="series-options-panel" hidden>
+              <div class="series-options" id="series-options" role="listbox" aria-label="Produktserien"></div>
+              <div class="series-scrollbar" hidden>
+                <button type="button" class="series-scroll-arrow" data-series-scroll="-1" aria-label="Serienliste nach oben scrollen"></button>
+                <div class="series-scroll-track" role="scrollbar" tabindex="0" aria-label="Serienliste scrollen" aria-controls="series-options" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="series-scroll-thumb"></span></div>
+                <button type="button" class="series-scroll-arrow" data-series-scroll="1" aria-label="Serienliste nach unten scrollen"></button>
+              </div>
+            </div>
           </div>
           <button type="submit" class="series-submit" disabled>Suchen</button>
         </form>

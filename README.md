@@ -34,6 +34,15 @@ Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, 
 
 ## Changelog
 
+### 03.12.2026 · Greta-Abgleich in Startseite V2, Kategorie V2, VCG V13 und ST V1
+
+- Seriensuche: weiße Scrollleiste mit marineblauen Dreieckspfeilen und abgerundetem, ziehbarem Griff nach Vorlage; Tastatur, Mausrad und Suchfilter bleiben nutzbar.
+- Kategorie Rundtöpfe: Muster-/Angebotsbuttons von 40 auf 30 px Höhe reduziert (−25 %).
+- VCG: SKU-Bildfläche auf 82 × 94 px vergrößert; Größenfilter mit maximal drei Reihen, vier Spalten für Durchmesser/Konizität und zwei für Volumenbereiche. Weitere vorhandene Werte lassen sich nachladen; aktive Werte bleiben sichtbar. Variantenkacheln mit passend skalierten, auf gleicher Höhe ausgerichteten Original-Siegeln ohne Überlagerungen.
+- ST: gemeinsame Produkt-/Boden-Komposition aus Originalfoto und geliefertem Bodendetail, ganze Bildfläche öffnet die Produktansicht mit zusätzlicher Bodenansicht im Modal. Bodenname/Nummer optional und mangels Quelle weggelassen; Bodendetail weiterhin als Serienillustration gekennzeichnet. Maßtabelle: „A · Länge Tray in cm“, „B · Breite Tray in cm“, „C · Höhe Tray in cm“; Quelldaten und cm/inch-Umschaltung erhalten.
+- Bestehende Versionsnummern aktualisiert; README, Übergabe und ST-Bildquellen gepflegt.
+- Prüfung: JavaScript-Syntax und Diff-Whitespace bestanden; lokale Ressourcen der vier aktuellen Einstiege vollständig; 30 ST-Kompositionen und 31 SHA-256-Prüfsummen geprüft. Chromium: Suche per Pfeilen/Griff/Tastatur, Journey bis VCG, Größen nachladen/auswählen/einklappen/zurücksetzen, konkrete Farbwahl/Merklistenaktion, ST-Produkt-/Bodenmodal und cm/inch sowie BP-Bildfunktion geprüft. Layout in 390/768/1440 px breiten Vorschau-Frames ohne horizontalen Überlauf; Kategoriebuttons in allen drei Breiten exakt 30 px.
+
 ### 03.12.2026 · Umzug zum beruflichen GitHub-Account
 
 - Aktuellen Stand aus `areich135/GPT` (Commit `32cc0b25e4d64f1daefea6643b0adda57893d4e4`) nach `areichpp/teku-clickdummys` übernommen, einschließlich vollständiger bisheriger Commit-Historie, aller Produktbereiche, Originalassets und Versionsarchive.

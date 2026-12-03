@@ -6,3 +6,19 @@
 .series-chevron[aria-expanded="true"]::after{transform:rotate(180deg)}
 .series-empty{margin:8px;font-size:14px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Greta's white rail, navy arrowheads and short rounded scroll thumb. */
+.series-picker{--series-rail:clamp(37px,3.5vw,60px)}
+.series-options-panel{position:absolute;z-index:2;inset:calc(100% - 1px) 0 auto;background:#fff;border:1px solid var(--navy);border-radius:0 0 10px 10px;overflow:hidden}
+.series-options-panel[hidden],.series-scrollbar[hidden]{display:none}
+.series-options-panel .series-options{position:relative;inset:auto;max-height:228px;padding:10px var(--series-rail) 10px 12px;border:0;border-radius:0;box-shadow:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.series-options-panel .series-options::-webkit-scrollbar{display:none}
+.series-scrollbar{position:absolute;z-index:3;inset:0 0 0 auto;width:var(--series-rail);display:grid;grid-template-rows:28px minmax(0,1fr) 28px;background:white}
+.series-scroll-arrow{display:grid;place-items:center;padding:0;color:var(--navy)}
+.series-scroll-arrow::after{content:"";border-inline:10px solid transparent;border-top:13px solid currentColor}
+.series-scroll-arrow[data-series-scroll="-1"]::after{transform:rotate(180deg)}
+.series-scroll-track{position:relative;touch-action:none;cursor:pointer}
+.series-scroll-thumb{position:absolute;left:50%;width:17px;min-height:38px;transform:translateX(-50%);border-radius:99px;background:var(--navy);cursor:grab}
+.series-scroll-track:active .series-scroll-thumb{cursor:grabbing}
+.series-scroll-track:focus-visible{outline:2px solid var(--navy);outline-offset:-3px;border-radius:9px}
+@media(max-width:620px){.series-options-panel .series-options{max-height:195px}}

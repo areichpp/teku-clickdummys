@@ -1,0 +1,180 @@
+{
+  "reference": {
+    "filename": "image(20261203-120514).png",
+    "provided": "2026-12-03",
+    "author": "Greta, vom Nutzer bereitgestellte Gestaltungsvorlage",
+    "sha256": "d46107dec5c76bcd967e29d929b1d85489ff411a7d183e17093a133fca51528b"
+  },
+  "floorCrop": {
+    "left": 249,
+    "top": 306,
+    "width": 108,
+    "height": 108,
+    "mask": {
+      "center": [
+        54,
+        54
+      ],
+      "radius": 52
+    },
+    "note": "Kreisförmiger Ausschnitt ohne Nummer, Bodenname oder Entwurfsnotiz; Serienillustration, kein artikelgenaues Foto."
+  },
+  "build": "node scripts/build-st-composites.cjs",
+  "assets": [
+    {
+      "path": "assets/st-bodendetail-greta.png",
+      "bytes": 11848,
+      "sha256": "92cd3d89dbadfdce84f1a80f7f859252c6d312d742c6dc3ed786bbeab29cc727"
+    },
+    {
+      "path": "assets/technical-composites/571197-st-3156-8-13-d-baseline-grau-pr.webp",
+      "bytes": 17388,
+      "sha256": "8a2458c840af206f91c9ff599099621cdeff911f7290084e9a7efb1cec90c107"
+    },
+    {
+      "path": "assets/technical-composites/571199-st-3156-8-13-baseline-grau-pr.webp",
+      "bytes": 17166,
+      "sha256": "de91eb4145321819754946c9f7e9b9152203fdaf53a09d150fc7f26422002c2a"
+    },
+    {
+      "path": "assets/technical-composites/571231-tt-3153-10-5-15-az-baseline-grau-pr.webp",
+      "bytes": 16850,
+      "sha256": "d143f646689f241ed03fa5a56b512fcc80fa26da304f78fd6f2d030f795ac92f"
+    },
+    {
+      "path": "assets/technical-composites/571232-st-3156-10-13-d-baseline-grau-pr.webp",
+      "bytes": 17614,
+      "sha256": "2187093398bccf508072fa83f3eda2df2d5feb218cac637fafefb45a6f79569d"
+    },
+    {
+      "path": "assets/technical-composites/571233-st-3156-10-13-baseline-grau-pr.webp",
+      "bytes": 17546,
+      "sha256": "43a7448ad8b77ce20450bf676ff536b67e233acf0373fd9dd10e23415017c394"
+    },
+    {
+      "path": "assets/technical-composites/571234-st-3153-10-5-15-d-baseline-grau-pr.webp",
+      "bytes": 16000,
+      "sha256": "d442fe566e7fe074ea50476b9be1ac214bea6def1c24a135686326a34f1dcc97"
+    },
+    {
+      "path": "assets/technical-composites/571235-st-3153-10-5-15-b-baseline-grau-pr.webp",
+      "bytes": 16374,
+      "sha256": "577381ae398b731453c4723b25204867a63fc04483fe57fd2b75c253e1ed9c6a"
+    },
+    {
+      "path": "assets/technical-composites/571237-st-3153-10-5-15-b7-baseline-grau-pr.webp",
+      "bytes": 15208,
+      "sha256": "01ab599e77a6affc01ddcb29778b0c70644fb206b7dcd3cd17c78e16908b01de"
+    },
+    {
+      "path": "assets/technical-composites/571238-st-2943-14-6-b-baseline-grau-pr.webp",
+      "bytes": 17608,
+      "sha256": "ca856a56feb90d9272605baec1cfe49c2b89d550951ccfaa28b931af5054e8d6"
+    },
+    {
+      "path": "assets/technical-composites/571240-st-2840-8-13-baseline-grau-pr.webp",
+      "bytes": 17270,
+      "sha256": "b1cf9401fb41df5156ef0e591e2f423ebf645e6525f42fe6848bcd3561335589"
+    },
+    {
+      "path": "assets/technical-composites/571241-st-2838-9-12-d-baseline-grau-pr.webp",
+      "bytes": 17574,
+      "sha256": "b2e67158dd9d1d150106c10d95272789ea1d8ea7a4f85349becb44d3cb3066a3"
+    },
+    {
+      "path": "assets/technical-composites/571242-st-2838-9-12-b-baseline-grau-pr.webp",
+      "bytes": 17600,
+      "sha256": "30edc8ed8e6e0bbef7a208f347fa1246bd01fb43848dc8b31392ee965567cfcb"
+    },
+    {
+      "path": "assets/technical-composites/571243-st-2838-9-12-circular-grau-pr.webp",
+      "bytes": 17034,
+      "sha256": "d63c12032be70854950e1036082759f3ddc259bde29e46abfdf260dd7661204b"
+    },
+    {
+      "path": "assets/technical-composites/571244-st-2838-9-12-ba-baseline-grau-pr.webp",
+      "bytes": 17406,
+      "sha256": "fd9772e8c1f3fb7965d2aa4c1f599c85d083c9f6f172be4d8259d169d350cdc4"
+    },
+    {
+      "path": "assets/technical-composites/571245-st-2254-11x11-10-std-d-baseline-grau-pr.webp",
+      "bytes": 16656,
+      "sha256": "35e4439a089555df51f6d9236138ea5647181230af0c4ed12607440c068f5104"
+    },
+    {
+      "path": "assets/technical-composites/571246-st-2254-11x11-10-az-d-baseline-grau-pr.webp",
+      "bytes": 17346,
+      "sha256": "13b40031eb7ea0401fd64c3825290d53b0e5556e9a593fca26137ccf15bbd5bd"
+    },
+    {
+      "path": "assets/technical-composites/571247-st-1856-9x9-12-bd-circular-grau-pr.webp",
+      "bytes": 16342,
+      "sha256": "05c63e9f4b59a47a56c148ef6f80ed6837aff6219f38d4201eb60648d032bdb0"
+    },
+    {
+      "path": "assets/technical-composites/571248-st-12-b-baseline-grau-pr.webp",
+      "bytes": 18126,
+      "sha256": "d372275486195039b5525c8adea2c9cb23e1f25d331f64fa8c1d7713c86ab048"
+    },
+    {
+      "path": "assets/technical-composites/571249-st-12-circular-grau-pr.webp",
+      "bytes": 17020,
+      "sha256": "6985443da73081a010a76e3d5c61ad664951121ea837c2aa2b7f02b3810a6671"
+    },
+    {
+      "path": "assets/technical-composites/571250-st-11-c-baseline-grau-pr.webp",
+      "bytes": 17138,
+      "sha256": "9ff6187769179d8ba1e104f08a6e91e810563a6040f028710574845611f2f1e0"
+    },
+    {
+      "path": "assets/technical-composites/571251-st-11-b-circular-grau-pr.webp",
+      "bytes": 17218,
+      "sha256": "e5844fdd15fcd3933b8f945ab621fd987cbb607026791d14d5f70081a5a1a998"
+    },
+    {
+      "path": "assets/technical-composites/572788-st-11-circular-grau-pr.webp",
+      "bytes": 16898,
+      "sha256": "746e1b345c9f59469c364eb8ab2593899c3c052b9e6a410b4561c3a116b77a3e"
+    },
+    {
+      "path": "assets/technical-composites/572789-st-2840-8-13-d-circular-grau-pr.webp",
+      "bytes": 17858,
+      "sha256": "3c424b86be081a6fae013b23d020b3583ed1f98b81bd0fa298d032a5a5bb920b"
+    },
+    {
+      "path": "assets/technical-composites/572790-st-3156-24-9-circular-grau-pr.webp",
+      "bytes": 17466,
+      "sha256": "d2af18595b2b7e17e5ef50219d9a6a64da69fd7f9a86a9a5f0cfa8aaa222a663"
+    },
+    {
+      "path": "assets/technical-composites/572791-st-3156-24-9-d-circular-grau-pr.webp",
+      "bytes": 17950,
+      "sha256": "d4a7271b7c9caa8443aac87a30c3f287ca844c6f287c578d08ba50dc249e5326"
+    },
+    {
+      "path": "assets/technical-composites/572792-st-3156-17-6-circular-grau-pr.webp",
+      "bytes": 16380,
+      "sha256": "2d793191bf2d356b257f1074fbb91531ec9a75db0fe062319b0f0235085837d7"
+    },
+    {
+      "path": "assets/technical-composites/572793-st-3156-17-6-d-circular-grau-pr.webp",
+      "bytes": 16632,
+      "sha256": "0890bfcadf05cb688784d8a3c4d3f5ddb06b93379f55ac77086ec0abf7b55e89"
+    },
+    {
+      "path": "assets/technical-composites/572794-st-3156-12-12-circular-grau-pr.webp",
+      "bytes": 16936,
+      "sha256": "23c3fca1b1c3db221ec503757a704da480f0394dfaec1cb5aa5121aa8546c917"
+    },
+    {
+      "path": "assets/technical-composites/572795-st-3156-12-12-d-circular-grau-pr.webp",
+      "bytes": 17176,
+      "sha256": "a13fcf46f16f676e8ff11d7ccaa9507a6baefeef67d41d286df7fd2f0c56ad4e"
+    },
+    {
+      "path": "assets/technical-composites/574715-st-1656-17-3-G-pr-circular-grau.webp",
+      "bytes": 14344,
+      "sha256": "4e0f750f8ef3ec6022eb536614e4e39ba437100bc4050b788308bf442a23fed8"
+    }
+  ]
+}
