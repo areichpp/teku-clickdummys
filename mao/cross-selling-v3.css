@@ -1,9 +1,9 @@
-html:has(#mao-accessory-dialog[open]) {
+html:has(:is(#mao-accessory-dialog, .accessory-bundle-dialog)[open]) {
   overflow: hidden;
 }
 
-[data-accessory-dialog] .hero-grid > .info-card,
-[data-accessory-dialog] .hero-grid > .gallery-card {
+[data-accessory-dialog="mao-accessory-dialog"] .hero-grid > .info-card,
+[data-accessory-dialog="mao-accessory-dialog"] .hero-grid > .gallery-card {
   width: 100%;
   max-width: 100%;
 }
@@ -12,7 +12,7 @@ html:has(#mao-accessory-dialog[open]) {
   transform: rotate(-90deg);
 }
 
-#mao-accessory-dialog {
+:is(#mao-accessory-dialog, .accessory-bundle-dialog) {
   --mao-dialog-inset: 28px;
   width: min(780px, calc(100% - 24px));
   max-height: min(90dvh, 780px);
@@ -20,7 +20,7 @@ html:has(#mao-accessory-dialog[open]) {
   overflow: hidden;
 }
 
-#mao-accessory-content {
+:is(#mao-accessory-content, .accessory-bundle-content) {
   display: flex;
   flex-direction: column;
   max-height: min(90dvh, 780px);
@@ -263,7 +263,7 @@ html:has(#mao-accessory-dialog[open]) {
 }
 
 @media (max-width: 620px) {
-  #mao-accessory-dialog {
+  :is(#mao-accessory-dialog, .accessory-bundle-dialog) {
     --mao-dialog-inset: 16px;
   }
 
@@ -299,3 +299,17 @@ html:has(#mao-accessory-dialog[open]) {
 
 .mao-accessory-card .mao-product-info{align-self:flex-end;color:var(--navy);font-size:14px;font-weight:400;line-height:1.35;text-decoration:underline;text-underline-offset:2px}
 .mao-accessory-card .mao-product-info:hover{color:var(--pink)}
+
+.accessory-bundle-related {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.accessory-bundle-related summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.accessory-bundle-related p {
+  margin: 6px 0 0;
+}

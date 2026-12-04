@@ -33,8 +33,8 @@
       entry('Ampeln, Schalen & Dekorgefäße – Kategorie', 'assets/ampeln.webp', 'https://www.poeppelmann.com/de/teku/Produkte/Ampeln-Schalen-Dekorgefaesse.html')
     ]},
     {label:'Zubehör', items:[
-      entry('MUK – Untersetzer', 'assets/zubehoer.webp', '../muk/?version=v2'),
-      entry('MHB / MHI / A – Hänger', 'assets/zubehoer.webp', '../mhb/?version=v2'),
+      entry('MUK – Untersetzer', 'assets/zubehoer.webp', '../muk/?version=v3'),
+      entry('MHB / MHI / A – Hänger', 'assets/zubehoer.webp', '../mhb/?version=v3'),
       entry('SH – Stockhalter', 'assets/zubehoer.webp', '../sh/?version=v2'),
       entry('STG – Stützgitter', 'assets/zubehoer.webp', '../stg/?version=v2'),
       entry('Zubehör – Kategorie', 'assets/zubehoer.webp', 'https://www.poeppelmann.com/de/teku/Produkte/Zubehoer.html')

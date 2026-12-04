@@ -98,14 +98,15 @@ function renderDetail(p,type){
  </article>`).join('')}</div>`;
 }
 function rowSections(p, expanded){
- const fittingTitle=config.fittingTitle||(config.label==='Ampeln'?'Passendes Zubehör':'Passende Produkte');
+ const dialogId=document.body.dataset.accessoryDialog;
+ const fittingTitle=config.fittingTitle||(config.label==='Ampeln'||dialogId?'Passendes Zubehör':'Passende Produkte');
  const sections=config.standalonePackaging?[
   ['variants','Varianten','accessories/assets/700239-farbvarianten-pikto.svg'],
   ['fitting',fittingTitle,'assets/tray-konfigurator-pikto.svg'],
   ['packaging','Verpackungsdaten'],
  ]:[['technical','Technische Daten'],['variants','Varianten'],['fitting',fittingTitle]];
  return sections.map(([type,label,icon])=>{
-  const dialog=type==='fitting'&&document.body.dataset.accessoryDialog;
+  const dialog=type==='fitting'&&dialogId;
   const attributes=dialog
     ? `data-open-accessory-dialog="${p.index}" aria-haspopup="dialog" aria-controls="${dialog}" ${p.fitting.length?'':'disabled'}`
     : `data-expand="${type}" data-id="${p.index}" aria-expanded="${expanded===type}" aria-controls="row-detail-${p.index}"`;

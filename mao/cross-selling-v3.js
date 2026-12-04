@@ -52,7 +52,7 @@
     $('[data-mao-hanger-measures]',content).innerHTML =
       `<div><dt>Länge</dt><dd>${measureHTML(hanger.length,'cm')}</dd></div>
        <div><dt>Haken-Ø</dt><dd>${measureHTML(hanger.hookDiameter,'mm')}</dd></div>`;
-    $('[data-mao-hanger-info]',content).href = '../mhb/?version=v2#article-'+(hanger.name==='MHI 45'?2:1);
+    $('[data-mao-hanger-info]',content).href = '../mhb/?version=v3#article-'+(hanger.name==='MHI 45'?2:1);
     $$('[data-mao-color]',content).forEach(button => {
       button.setAttribute('aria-pressed',String(hanger.variants[Number(button.dataset.maoColor)] === hangerVariant));
     });
@@ -106,7 +106,7 @@
             </div>
             <div class="mao-colors" data-mao-colors role="group" aria-label="Hängerfarbe"></div>
             ${include('hanger','Hänger hinzufügen')}
-            <a class="mao-product-info" target="_blank" rel="noopener" data-mao-hanger-info href="../mhb/?version=v2#article-1">Weitere Produktinfos</a>
+            <a class="mao-product-info" target="_blank" rel="noopener" data-mao-hanger-info href="../mhb/?version=v3#article-1">Weitere Produktinfos</a>
           </section>
           <section class="mao-accessory-card mao-saucer" aria-labelledby="mao-saucer-title">
             <h3 id="mao-saucer-title">Untersetzer</h3>
@@ -121,7 +121,7 @@
               <div><dt>Höhe</dt><dd>${measureHTML(saucer.height,'cm')}</dd></div>
             </dl>
             ${include('saucer','Untersetzer hinzufügen')}
-            <a class="mao-product-info" target="_blank" rel="noopener" href="../muk/?version=v2#article-0">Weitere Produktinfos</a>` : '<p>Für diese Ampel ist kein Untersetzer hinterlegt.</p>'}
+            <a class="mao-product-info" target="_blank" rel="noopener" href="../muk/?version=v3#article-0">Weitere Produktinfos</a>` : '<p>Für diese Ampel ist kein Untersetzer hinterlegt.</p>'}
           </section>
         </div>
       </div>

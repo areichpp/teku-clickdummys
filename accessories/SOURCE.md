@@ -40,6 +40,12 @@ Hänger/Untersetzer werden außerdem über ihre gemeinsam zugeordneten MAK-Ampel
 
 Für MAK/VAA/TCA verwenden die Kacheln die Original-Empfehlungsbilder der drei Referenzseiten als **Serienansicht** und deren dort belegte Original-PDP-Links. Für weitere katalogbelegte VDA/VSA/VSB-Kombinationen liegen hier keine geprüften Bilder/Links vor: benannte Textkacheln statt erfundener Fotos oder URLs.
 
+## Bundle-Varianten für Hänger und Untersetzer V3
+
+Abruf am 03.12.2026. Die Ampeln zu den bestehenden Katalogzuordnungen verwenden zusätzlich die veröffentlichten Maße, Artikelnummern, Farben und Originalvariantenbilder der deutschen TEKU-Seiten für [MAK](https://www.poeppelmann.com/de/teku/produkte/mak-ampeln), [VAA](https://www.poeppelmann.com/de/teku/produkte/vaa-ampeln) und [TCA](https://www.poeppelmann.com/de/teku/produkte/tca-ampeln). Ausgelesen wurden die Produktliterale für neun Modelle mit 33 Varianten. Die 18 neu benötigten Original-WebP-Dateien sind im Asset-Manifest mit URL und Prüfsumme erfasst. MAO verwendet die vorhandenen Katalogdaten. VDA, VSA und VSB sind im Dialog als weitere zugeordnete Gefäße genannt.
+
+Rechts werden die vorhandenen Zuordnungen über die gewählte Ampel ausgewertet (`via`). Beispiel MUK 25: MAK 20 mit MHB 33 oder MAK 25 mit MHI 38/45. Für MAO 25/27 bleibt auf den Hänger-PDPs das Untersetzerfeld ohne Option. Die Demo-Zuordnung für MAO 25 bleibt auf der Ampel-PDP beschrieben.
+
 ## Darstellung und Maßeinheiten
 
 Neue Kategorien: `mao/`, `muk/`, `mhb/`, jeweils V1. Gemeinsame Filter, SKU-Zeilen, Variantenkacheln mit eigenem Merklistenherz, rechte Listen, Verpackung als Zeilen und zweistufige Inline-Anfrage verwenden die vorhandenen Komponenten. Keine BP-Plug-/Zell-/CC-Maße auf neue Serien übertragen. MAO/MUK können den vorhandenen Rundrechner mit ihrem Durchmesser öffnen; Hänger haben keinen Stellflächenrechner.

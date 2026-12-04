@@ -1579,3 +1579,118 @@ const ACCESSORY_CATALOG=[
     "localIndex": 3
   }
 ];
+
+// Basket variants from the MAK, VAA and TCA product pages for accessory bundles.
+ACCESSORY_CATALOG.push(
+  {
+    index: 1300, name: "MAK 20", diameter: 20, height: 13.4, volume: 3,
+    variants: [
+      {color: "Circular ton", category: "Circular360", orderNo: "11218208002",
+        image: "../accessories/assets/456506-mak-ton-pr.webp"},
+      {color: "Circular weiß", category: "Circular360", orderNo: "11218208401",
+        image: "../accessories/assets/456505-mak-weiss-pr.webp"},
+    ]
+  },
+  {
+    index: 1301, name: "MAK 25", diameter: 25, height: 15.4, volume: 5,
+    variants: [
+      {color: "Circular weiß", category: "Circular360", orderNo: "11216408401",
+        image: "../accessories/assets/456505-mak-weiss-pr.webp"},
+      {color: "Circular ton", category: "Circular360", orderNo: "11216408001",
+        image: "../accessories/assets/456506-mak-ton-pr.webp"},
+      {color: "Circular brombeer", category: "Circular360", orderNo: "11216408603",
+        image: "../accessories/assets/696438-mak-brombeer-pr.webp"},
+      {color: "Circular anthrazit", category: "Circular360", orderNo: "11216408101",
+        image: "../accessories/assets/696440-mak-anthrazit-pr.webp"},
+      {color: "Circular rot", category: "Circular360", orderNo: "11216408601",
+        image: "../accessories/assets/696435-mak-rot-pr.webp"},
+      {color: "Circular pink", category: "Circular360", orderNo: "11216408602",
+        image: "../accessories/assets/696436-mak-pink-pr.webp"},
+      {color: "Recyclable gelb", category: "Recyclable", orderNo: "11216400901",
+        image: "../accessories/assets/696437-mak-gelb-pr.webp"},
+      {color: "Recyclable orange", category: "Recyclable", orderNo: "11216400803",
+        image: "../accessories/assets/696439-mak-orange-pr.webp"},
+    ]
+  },
+  {
+    index: 1302, name: "MAK 27", diameter: 27, height: 16.4, volume: 6,
+    variants: [
+      {color: "Circular weiß", category: "Circular360", orderNo: "11217818401",
+        image: "../accessories/assets/456505-mak-weiss-pr.webp"},
+      {color: "Circular ton", category: "Circular360", orderNo: "11217818001",
+        image: "../accessories/assets/456506-mak-ton-pr.webp"},
+    ]
+  },
+  {
+    index: 1400, name: "VAA 15", diameter: 15, height: 10, volume: 1.15,
+    variants: [
+      {color: "Circular ton/grau", category: "Circular360", orderNo: "11310908001",
+        image: "../accessories/assets/456282-vaa-ton-grau-pr.webp"},
+      {color: "Circular weiß/grau", category: "Circular360", orderNo: "11310908401",
+        image: "../accessories/assets/456273-vaa-weiss-grau-pr.webp"},
+    ]
+  },
+  {
+    index: 1401, name: "VAA 17", diameter: 17, height: 10.7, volume: 1.6,
+    variants: [
+      {color: "Circular ton/grau", category: "Circular360", orderNo: "11309588007",
+        image: "../accessories/assets/456282-vaa-ton-grau-pr.webp"},
+      {color: "Circular weiß/grau", category: "Circular360", orderNo: "11309588407",
+        image: "../accessories/assets/456273-vaa-weiss-grau-pr.webp"},
+    ]
+  },
+  {
+    index: 1402, name: "VAA 19", diameter: 19, height: 12.6, volume: 2.5,
+    variants: [
+      {color: "Circular rot/grau", category: "Circular360", orderNo: "11309468604",
+        image: "../accessories/assets/459078-vaa-circular-rot-grau-pr.webp"},
+      {color: "Circular pink/grau", category: "Circular360", orderNo: "11309468606",
+        image: "../accessories/assets/459082-vaa-circular-pink-grau-pr.webp"},
+      {color: "Circular ton/grau", category: "Circular360", orderNo: "11309468004",
+        image: "../accessories/assets/456282-vaa-ton-grau-pr.webp"},
+      {color: "Circular grün/grau", category: "Circular360", orderNo: "11309468507",
+        image: "../accessories/assets/459080-vaa-circular-gruen-grau-pr.webp"},
+      {color: "Circular weiß/grau", category: "Circular360", orderNo: "11309468406",
+        image: "../accessories/assets/456273-vaa-weiss-grau-pr.webp"},
+      {color: "Circular anthrazit/grau", category: "Circular360", orderNo: "11309468104",
+        image: "../accessories/assets/711895-vaa-anthrazit-grau-pr.webp"},
+      {color: "Circular gelb/grau", category: "Circular360", orderNo: "11309468904",
+        image: "../accessories/assets/459079-vaa-circular-gelb-grau-pr.webp"},
+      {color: "Circular brombeer/grau", category: "Circular360", orderNo: "11309468607",
+        image: "../accessories/assets/459081-vaa-circular-brombeer-grau-pr.webp"},
+    ]
+  },
+  {
+    index: 1403, name: "VAA 21", diameter: 21, height: 13.7, volume: 3,
+    variants: [
+      {color: "Circular ton", category: "Circular360", orderNo: "11309038005",
+        image: "../accessories/assets/456278-vaa-ton-pr.webp"},
+      {color: "Circular weiß/grau", category: "Circular360", orderNo: "11309038406",
+        image: "../accessories/assets/456273-vaa-weiss-grau-pr.webp"},
+      {color: "Circular anthrazit/grau", category: "Circular360", orderNo: "11309038104",
+        image: "../accessories/assets/711895-vaa-anthrazit-grau-pr.webp"},
+    ]
+  },
+  {
+    index: 1404, name: "VAA 22/23 VOL", diameter: 22, height: 14.9, volume: 3.6,
+    variants: [
+      {color: "Circular ton", category: "Circular360", orderNo: "11304568005",
+        image: "../accessories/assets/456278-vaa-ton-pr.webp"},
+      {color: "Circular weiß/grau", category: "Circular360", orderNo: "11304568407",
+        image: "../accessories/assets/456273-vaa-weiss-grau-pr.webp"},
+    ]
+  },
+  {
+    index: 1500, name: "TCA 30", diameter: 30, height: 18.3, volume: 7.7,
+    variants: [
+      {color: "Circular kiefergrün", category: "Circular360", orderNo: "11204228504",
+        image: "../accessories/assets/456430-tca-kiefergruen-pr.webp"},
+      {color: "Circular weiß", category: "Circular360", orderNo: "11204228404",
+        image: "../accessories/assets/456424-tca-weiss-pr.webp"},
+      {color: "Circular ton", category: "Circular360", orderNo: "11204228004",
+        image: "../accessories/assets/456425-tca-ton-pr.webp"},
+      {color: "Circular anthrazit", category: "Circular360", orderNo: "11204228104",
+        image: "../accessories/assets/456434-tca-anthrazit-pr.webp"},
+    ]
+  },
+);

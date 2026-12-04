@@ -523,6 +523,114 @@
       "sha256": "1d58b9ec12b36867596afb50d254e3bf3425dc176ce311b3d335bc73ed2b4426",
       "bytes": 21616,
       "retrieved": "2026-11-26"
+    },
+    "https://static.teku.com/assets/456505/mak-weiss-pr.psd": {
+      "path": "assets/456505-mak-weiss-pr.webp",
+      "sha256": "2597c6a39ec5566d2be1ece2a056766a6dcff50e29d6b4a4f8f86425a28cc430",
+      "bytes": 10592,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696438/mak-brombeer-pr.psd": {
+      "path": "assets/696438-mak-brombeer-pr.webp",
+      "sha256": "793778aa62a528a7175fd1587cb2c1625e09a16becc5fa1f41ad9dd9a588fee4",
+      "bytes": 13794,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696440/mak-anthrazit-pr.psd": {
+      "path": "assets/696440-mak-anthrazit-pr.webp",
+      "sha256": "e75c0f8575c8da23f47323b3a7ee60e5d89b1ad4dd89623cb877ccf86e93a98b",
+      "bytes": 12534,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696435/mak-rot-pr.psd": {
+      "path": "assets/696435-mak-rot-pr.webp",
+      "sha256": "4ff933f3f24a7e2b963236682ece531c0b5331115a021fde381668f32f3b934e",
+      "bytes": 14536,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696436/mak-pink-pr.psd": {
+      "path": "assets/696436-mak-pink-pr.webp",
+      "sha256": "0eda3d47df4503181566a4aa3e52ffe28ccba6bba37084e669b7643d5317d543",
+      "bytes": 14172,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696437/mak-gelb-pr.psd": {
+      "path": "assets/696437-mak-gelb-pr.webp",
+      "sha256": "e784e49cfb16f9c69420bc566d50d39bdb6b644777aee3b35241c70c7e8b9dab",
+      "bytes": 14064,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/696439/mak-orange-pr.psd": {
+      "path": "assets/696439-mak-orange-pr.webp",
+      "sha256": "6e2f3805c57f1508168e6d5601e4123ca78c6177337b4ed1cf71f65ad77b4343",
+      "bytes": 14762,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/456273/vaa-weiss-grau-pr.psd": {
+      "path": "assets/456273-vaa-weiss-grau-pr.webp",
+      "sha256": "7e9e36808e41e863f32908146d8757abdc92eb3b672d2e2f81ecc7d58325ae8d",
+      "bytes": 18992,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/459078/vaa-circular-rot-grau-pr.psd": {
+      "path": "assets/459078-vaa-circular-rot-grau-pr.webp",
+      "sha256": "6e21fa4c2141335c9c4ccb10a422ab9ea836f5600066c331172cb8c37847207e",
+      "bytes": 14990,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/459082/vaa-circular-pink-grau-pr.psd": {
+      "path": "assets/459082-vaa-circular-pink-grau-pr.webp",
+      "sha256": "6672d92a68ea60fa06cee9a08b49799ccc61679fb0c4bf5a665af7117c44b1c0",
+      "bytes": 14606,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/459080/vaa-circular-gruen-grau-pr.psd": {
+      "path": "assets/459080-vaa-circular-gruen-grau-pr.webp",
+      "sha256": "4a69b00955dcaaf5ef9068829d45bd5f32811f746d23a4f85112b56e4cb468ac",
+      "bytes": 14494,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/711895/vaa-anthrazit-grau-pr.psd": {
+      "path": "assets/711895-vaa-anthrazit-grau-pr.webp",
+      "sha256": "b545cc3398dd868433bcddddbeca28edc1f41b82828e7ed9ed9d33f1cb4254e6",
+      "bytes": 75484,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/459079/vaa-circular-gelb-grau-pr.psd": {
+      "path": "assets/459079-vaa-circular-gelb-grau-pr.webp",
+      "sha256": "d6f92725eeb58fa8a9315b1c30dc72c91ec17f1a7bffe3e174738e29d0fc53e0",
+      "bytes": 66252,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/459081/vaa-circular-brombeer-grau-pr.psd": {
+      "path": "assets/459081-vaa-circular-brombeer-grau-pr.webp",
+      "sha256": "23f86bc230e50b504d1999aa5a5632e94bb3333595f9d00ae2e1e1a4264734ef",
+      "bytes": 14552,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/456278/vaa-ton-pr.psd": {
+      "path": "assets/456278-vaa-ton-pr.webp",
+      "sha256": "4dccda464257c757c9b6f688ecca6972f5055139991e4d93f380111f3f2dcf44",
+      "bytes": 15854,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/456430/tca-kiefergruen-pr.psd": {
+      "path": "assets/456430-tca-kiefergruen-pr.webp",
+      "sha256": "190d30a67a082dbfd1b951859e66844ba644076b63645f3a7449f1a7d5d0f6e6",
+      "bytes": 17092,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/456424/tca-weiss-pr.psd": {
+      "path": "assets/456424-tca-weiss-pr.webp",
+      "sha256": "b81475dd008c2fd972ae71e6b44206f6f2baf7d7c8847ef46a6ce32b17a0cf46",
+      "bytes": 18844,
+      "retrieved": "2026-12-03"
+    },
+    "https://static.teku.com/assets/456434/tca-anthrazit-pr.psd": {
+      "path": "assets/456434-tca-anthrazit-pr.webp",
+      "sha256": "b299ad34d3e373a530779f3ef85b0241380d947a0a160e09ece9a45728d9c83c",
+      "bytes": 17778,
+      "retrieved": "2026-12-03"
     }
   },
   "catalog": "https://static.teku.com/assets/712404/teku-de.pdf"

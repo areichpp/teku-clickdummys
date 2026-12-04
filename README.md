@@ -9,8 +9,8 @@ Die Kopfzeile führt zur Startseite, zu acht Produktdetail-Entwürfen und zur Ka
 - **Trays / ST:** V2 mit 30 Transport- und Kulturtrays, Maßzeichnung und CC-Wagen oberhalb der Maßtabelle sowie lokalen CC-Lagen-Tooltips. V1 bleibt über den Versionsumschalter erreichbar.
 
 - **Ampeln / MAO:** V3 mit 5 Artikeln, 38 Varianten und Zubehörauswahl im Dialog. V1 und V2 bleiben über den Versionsumschalter erreichbar.
-- **Untersetzer / MUK:** V2 mit 2 Artikeln, 4 Varianten und katalogbelegten MAK-Zuordnungen.
-- **Hänger / MHB, MHI, A:** V2 mit 4 Artikeln, 34 Varianten und Erklärung des Haken-Durchmessers.
+- **Untersetzer / MUK:** V3 mit 2 Artikeln, 4 Varianten und Zubehördialog für passende Ampeln und Hänger.
+- **Hänger / MHB, MHI, A:** V3 mit 4 Artikeln, 34 Varianten und Zubehördialog für passende Ampeln und Untersetzer.
 - **Stockhalter / SH:** V2 mit SH 17 und SH 19, Verpackungsdaten und je sechs Rundtopfkacheln.
 - **Stützgitter / STG:** V2 mit 9 Artikeln, Durchmesser und Höhe, Verpackungsdaten und passenden Rundtöpfen.
 
@@ -26,13 +26,21 @@ Die aktuellen Produktdetail-Entwürfe enthalten die rechten Listen für Muster, 
 
 - [Ampeln MAO V3 öffnen](https://areichpp.github.io/teku-clickdummys/mao/?version=v3#article-3)
 - [Ampeln MAO V1 öffnen](https://areichpp.github.io/teku-clickdummys/mao/v1.html?version=v1)
-- [Untersetzer MUK V2 öffnen](https://areichpp.github.io/teku-clickdummys/muk/?version=v2)
-- [Hänger V2 öffnen](https://areichpp.github.io/teku-clickdummys/mhb/?version=v2)
+- [Untersetzer MUK V3 öffnen](https://areichpp.github.io/teku-clickdummys/muk/?version=v3)
+- [Hänger V3 öffnen](https://areichpp.github.io/teku-clickdummys/mhb/?version=v3)
 - [Stockhalter SH V2 öffnen](https://areichpp.github.io/teku-clickdummys/sh/?version=v2)
 - [Stützgitter STG V2 öffnen](https://areichpp.github.io/teku-clickdummys/stg/?version=v2)
 - [Neue Serien: Quellen und Kompatibilitäten](accessories/SOURCE.md)
 
 ## Changelog
+
+### 03.12.2026 · Zubehördialoge für Hänger und Untersetzer V3
+
+- „Passendes Zubehör“ übernimmt die aktuelle SKU-Farbe. Der Hänger bzw. Untersetzer ist oben vorausgewählt, Ampel und weiteres Zubehör sind zunächst abgewählt.
+- Links lassen sich Ampelmodell und Farbe wählen. Rechts erscheinen die Untersetzer bzw. Hänger, die über das gewählte Ampelmodell belegt sind. Ändert sich dadurch der passende Artikel, wird er erneut zur optionalen Auswahl angeboten.
+- Beide Zubehörkarten zeigen Originalbilder, Maße, Farbauswahl und „Weitere Produktinfos“. Muster, Angebot und Merkliste übernehmen die ausgewählten Varianten gemeinsam. MAK, VAA und TCA verwenden die Varianten der offiziellen TEKU-Produktseiten.
+- V2 bleibt für beide Produktbereiche erreichbar. Startseite, Versionsumschalter und Zubehörlinks der Ampeln führen zu V3.
+- Prüfung in Chromium: alle sechs SKU-Dialoge, Modell- und Farbwechsel, drei Listen und beide Anfrageformulare, V2-Routing und Merklisten-Erhalt, MAO-Links sowie Dialoglayout bei 390, 768 und 1440 px. Neue Bilddateien per SHA-256 geprüft.
 
 ### 03.12.2026 · Gemeinsame Anfrage und Merkliste auf allen PDPs; Ampeln MAO V3
 
